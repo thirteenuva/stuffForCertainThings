@@ -1,0 +1,9 @@
+pyserial>=3.5
+matplotlib>=3.7
+requests>=2.28
+# tkinter is part of the standard library
+
+# Build / packaging (install only when building standalone binaries)
+# pip install pyinstaller
+# Then run: python build.py
+# This produces a true single-file executable that requires no Python on the target machine.

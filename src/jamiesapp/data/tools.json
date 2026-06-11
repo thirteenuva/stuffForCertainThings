@@ -1,0 +1,24 @@
+[
+  {
+    "id": "hss_10mm",
+    "dia_mm": 10.0,
+    "type": "HSS endmill",
+    "flutes": 4,
+    "max_rpm_aluminum": 2500,
+    "max_rpm_steel": 800,
+    "recommended_sfm_aluminum": 150,
+    "recommended_sfm_steel": 60,
+    "notes": "Conservative values for 5-7.5 HP BT-30 on Mycenter-0. Reduce further for long stickout or poor rigidity."
+  },
+  {
+    "id": "carbide_6mm",
+    "dia_mm": 6.0,
+    "type": "Carbide endmill",
+    "flutes": 4,
+    "max_rpm_aluminum": 8000,
+    "max_rpm_steel": 3000,
+    "recommended_sfm_aluminum": 300,
+    "recommended_sfm_steel": 120,
+    "notes": "Use with caution on low-power machine. Start 20-30% lower than these values."
+  }
+]
